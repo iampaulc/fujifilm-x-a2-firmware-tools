@@ -1,0 +1,30 @@
+{
+  "model": "X-A2",
+  "slug": "x-a2",
+  "processor": "Unknown",
+  "file": "FWUP0006.DAT",
+  "version": "1.48",
+  "kind": 4,
+  "status": "CFW-FULL",
+  "sha256": "1fcde48563d31bf387f65e326592ecff0eb3eebf14f6ba5a8b4145b9cfc722bf",
+  "streams": [
+    {
+      "file": "stream_00_0x16025c.bin",
+      "offsetHex": "0x16025c",
+      "wordBits": 32,
+      "baseHex": "0x61c400",
+      "entryHex": "0x671280",
+      "gzName": "stream_00_0x16025c.c.gz",
+      "funcs": 1
+    },
+    {
+      "file": "stream_01_0x2a025c.bin",
+      "offsetHex": "0x2a025c",
+      "wordBits": 32,
+      "baseHex": "0xbc94e0",
+      "entryHex": "0xd70ef0",
+      "gzName": "stream_01_0x2a025c.c.gz",
+      "funcs": 1
+    }
+  ]
+}
